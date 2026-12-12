@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Thoughtfully curated gift boxes for the people who make life special." />
+  <title>2 Friends. 1 Gift. — Thoughtful gifting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">A little thoughtfulness goes a long way <span>♡</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="2 Friends. 1 Gift. home">
+      <span class="brand-main">2 Friends. 1 Gift.</span>
+      <span class="brand-sub">CURATED WITH LOVE</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#category/fabric">Fabric Gifts</a>
+      <a href="#category/food">Food Gifts</a>
+      <a href="#friendships">Friendship Collections</a>
+      <a href="#story">Our Story</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Search">⌕</button>
+      <a class="icon-button" href="#wishlist" aria-label="Wishlist">♡ <span id="wishlistCount" class="count">0</span></a>
+      <a class="icon-button" href="#cart" aria-label="Shopping bag">▢ <span id="cartCount" class="count">0</span></a>
+    </div>
+  </header>
+  <div class="search-panel hidden" id="searchPanel">
+    <input id="searchInput" type="search" placeholder="Search thoughtful gifts..." />
+    <button class="button button-dark" id="searchButton">Search</button>
+  </div>
+  <main id="app" aria-live="polite"></main>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div>
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-main">2 Friends. 1 Gift.</span>
+          <span class="brand-sub">CURATED WITH LOVE</span>
+        </a>
+        <p>Thoughtful little things for the people who mean a lot.</p>
+      </div>
+      <div><h4>Explore</h4><a href="#category/fabric">Fabric Gifts</a><a href="#category/food">Food Gifts</a><a href="#friendships">Friendship Collections</a></div>
+      <div><h4>Help</h4><a href="#story">Our Story</a><a href="#contact">Contact</a><a href="#faq">FAQs</a></div>
+      <div><h4>Stay connected</h4><p>Follow along for thoughtful gifting inspiration.</p><a href="#instagram">Instagram ↗</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 2 Friends. 1 Gift.</span><span>Made with a little extra thought ♡</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
