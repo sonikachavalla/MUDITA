@@ -51,28 +51,34 @@ function productCard(p){
 }
 function renderHome(){
   app.innerHTML=`
-  <section class="hero">
-    <div class="hero-copy"><span class="eyebrow">Little gestures, meaningful connections</span>
-      <h1>Two Friends.<br>One Gift.<br><em>A thousand little memories.</em></h1>
-      <p>Thoughtfully curated gift boxes for the girl who makes life a little more special.</p>
-      <a class="button button-dark" href="#category/all">Explore gift boxes <span>→</span></a>
+  <section class="home-intro">
+    <div class="intro-copy">
+      <span class="hand-note">A little corner for your favourite people</span>
+      <h1>Because she<br>deserves a <em>little</em><br>something.</h1>
+      <p>Not just another gift box. A collection of things we'd pick for our own friends — useful, lovely, and chosen with a reason.</p>
+      <a class="underlined-link" href="#category/all">Find her something <span>↗</span></a>
+      <div class="intro-footnote">Made for the “this reminded me of you” moments.</div>
     </div>
-    <div class="hero-image"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1400&q=85" alt="Thoughtfully wrapped gift with flowers"><div class="hero-note">A little something, just for you ♡</div></div>
+    <div class="intro-picture-wrap">
+      <div class="intro-picture"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1400&q=85" alt="A thoughtfully wrapped gift"></div>
+      <span class="photo-caption">wrapped with a little extra care</span>
+      <span class="scribble-heart">♡</span>
+    </div>
+    <div class="intro-number">NO. 01 <span>—</span> THE GIFTING CLUB</div>
   </section>
-  <section class="section"><div class="container">
-    <div class="section-heading"><span class="eyebrow">Thoughtfully put together</span><h2>Explore our edits</h2><p>Two ways to make someone's day. Find a little something that feels just right.</p></div>
-    <div class="category-grid">
-      <a class="category-card" href="#category/fabric"><img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=1200&q=85" alt="Fabric gift accessories"><div class="category-overlay"><h3>The Fabric Edit</h3><p>Soft textures, everyday favourites and thoughtful details.</p><span class="text-link">Explore fabric gifts →</span></div></a>
-      <a class="category-card" href="#category/food"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1200&q=85" alt="Food gift box"><div class="category-overlay"><h3>The Food Edit</h3><p>Little treats, delicious surprises and moments to share.</p><span class="text-link">Explore food gifts →</span></div></a>
-    </div>
+  <section class="quick-edits container">
+    <div class="quick-intro"><span class="eyebrow">Two little worlds</span><h2>What are we<br>in the mood for?</h2><p>Something to keep, or something to eat. Both say “I thought of you”.</p></div>
+    <a class="edit-tile fabric-tile" href="#category/fabric"><img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=1200&q=85" alt="Fabric accessories"><span class="tile-index">01 / FABRIC</span><span class="tile-title">Things to keep <b>↗</b></span></a>
+    <a class="edit-tile food-tile" href="#category/food"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1200&q=85" alt="A sweet gift"><span class="tile-index">02 / FOOD</span><span class="tile-title">Things to eat <b>↗</b></span></a>
+  </section>
+  <section class="friendship-section personal-section" id="friendships"><div class="container">
+    <div class="personal-heading"><div><span class="eyebrow">The people behind the parcels</span><h2>Three friends.<br>Three very different love languages.</h2></div><p>These are our people. Each collection starts with a friend in mind — her little habits, her favourite things, and all the reasons we love her.</p></div>
+    <div class="friend-grid">${friends.map((f,i)=>`<a class="friend-card" href="#collection/${f.id}"><div class="friend-image"><img src="${f.image}" alt="${f.name} friendship collection"><span class="friend-index">0${i+1}</span></div><div class="friend-info"><span class="eyebrow">A collection for a friend</span><h3>${f.name}</h3><p>${f.short}</p><span class="text-link">Get to know this edit ↗</span></div></a>`).join("")}</div>
   </div></section>
-  <section class="section friendship-section" id="friendships"><div class="container">
-    <div class="section-heading"><span class="eyebrow">A little something from us</span><h2>Every friendship has its own story.</h2><p>These collections are inspired by ours — the people, moments and little things that make each friendship special.</p></div>
-    <div class="friend-grid">${friends.map(f=>`<a class="friend-card" href="#collection/${f.id}"><div class="friend-image"><img src="${f.image}" alt="${f.name} friendship collection"></div><div class="friend-info"><span class="eyebrow">A friendship collection</span><h3>${f.name}</h3><p>${f.short}</p><span class="text-link">View collection →</span></div></a>`).join("")}</div>
-  </div></section>
-  <section class="section"><div class="container"><div class="section-heading"><span class="eyebrow">Picked with care</span><h2>Little favourites</h2><p>A few of the gift boxes our customers come back to.</p></div><div class="product-grid">${products.slice(0,4).map(productCard).join("")}</div><div class="center-action"><a class="button button-outline" href="#category/all">View all gifts</a></div></div></section>
-  <section class="story-band" id="story"><img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1200&q=85" alt="Friends spending time together"><div class="story-copy"><span class="eyebrow">A note from us</span><h2>Good things are better when shared.</h2><p>2 Friends. 1 Gift. began with a simple thought: the best gifts are the ones that remind someone how much they mean to you. Our boxes bring together thoughtful finds, personal touches and a little piece of the friendships that inspired them.</p><a class="text-link" href="#story">A little more about us →</a></div></section>`;
+  <section class="section favourites-section"><div class="container"><div class="favourites-heading"><div><span class="eyebrow">A few good ideas</span><h2>Currently in our good books.</h2></div><a class="underlined-link" href="#category/all">See everything ↗</a></div><div class="product-grid">${products.slice(0,4).map(productCard).join("")}</div></div></section>
+  <section class="note-to-you" id="story"><div class="note-photo"><img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1200&q=85" alt="Friends sharing a moment"></div><div class="note-copy"><span class="hand-note">A note from the two of us</span><h2>We started with<br>our own people<br>in mind.</h2><p>We are two friends who believe gifting shouldn't feel like a task on a to-do list. It should feel personal. So we started putting together boxes we'd genuinely be excited to give — with a little story tucked into every one.</p><a class="underlined-link" href="#friendships">Meet the friendships ↗</a><span class="note-signoff">With love, always. <b>♡</b></span></div></section>`;
 }
+
 function renderCategory(type){
   const title=type==="fabric"?"The Fabric Edit":type==="food"?"The Food Edit":"All Gift Boxes";
   const intro=type==="fabric"?"Thoughtful fabric finds, little everyday favourites and soft details.":type==="food"?"Delicious little treats, cosy favourites and gifts made to be shared.":"Explore thoughtfully curated boxes for your favourite people.";
