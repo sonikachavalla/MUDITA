@@ -171,3 +171,49 @@ select, .field { border:1px solid var(--line); background:white; padding:11px 12
   .form-grid { grid-template-columns:1fr; }
   .form-field.full { grid-column:auto; }
 }
+
+
+/* A more personal, editorial direction for 2 Friends. 1 Gift. */
+:root{--ivory:#f3eee5;--rose:#b56e5c;--taupe:#a68b68;--sage:#737c62;--espresso:#3f332d;--ink:#3f332d;--muted:#786e65;--line:#ded5c9;--white:#fbf9f5;--shadow:none}
+body{background:#fbf9f5;font-family:"DM Sans",sans-serif;color:#3f332d}
+.announcement{background:#d9c8b6;color:#44372f;font-size:10px;letter-spacing:.12em;padding:8px 12px;text-transform:uppercase}
+.site-header{height:76px;background:#fbf9f5;border-bottom:1px solid #e7dfd5;padding:10px 6%}
+.brand-main{font-size:29px;font-weight:600}.brand-sub{font-size:7px;letter-spacing:.3em;color:#9c6d5e}
+.main-nav{gap:24px}.main-nav a{font-size:11px}.icon-button{font-size:18px}
+.container{width:min(1120px,88%)}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;color:#3f332d;font-weight:500}
+.eyebrow{font-size:9px;letter-spacing:.2em;color:#9d6a59}
+.button{border-radius:0;font-size:10px;letter-spacing:.11em;padding:14px 22px}
+.button-dark{background:#45372f}.button-dark:hover{background:#9d6a59}
+.button-outline{border-color:#8c7768}
+.home-intro{position:relative;min-height:610px;padding:70px 9% 75px;background:#eee7dc;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%;overflow:hidden}
+.intro-copy{max-width:510px;padding-left:2%;position:relative;z-index:2}
+.hand-note{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:21px;color:#9c6a5b}
+.intro-copy h1{font-size:clamp(58px,7vw,94px);line-height:.86;letter-spacing:-.045em;margin:25px 0 22px}
+.intro-copy h1 em{color:#a96f5d;font-weight:400}
+.intro-copy p{max-width:380px;font-size:13px;line-height:1.9;color:#71665d}
+.underlined-link{display:inline-flex;align-items:center;gap:18px;border-bottom:1px solid #8c6b5b;padding:0 0 8px;color:#493b33;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-top:15px}
+.underlined-link span{font-size:17px}.intro-footnote{font:italic 17px "Cormorant Garamond",serif;color:#8b7a6c;margin-top:55px}
+.intro-picture-wrap{position:relative;max-width:530px;margin-left:auto;width:100%;padding:12px 12px 38px;background:#fbf9f5;transform:rotate(1.2deg)}
+.intro-picture{height:410px;overflow:hidden}.intro-picture img{width:100%;height:100%;object-fit:cover;filter:saturate(.78)}
+.photo-caption{position:absolute;bottom:12px;left:18px;font:italic 17px "Cormorant Garamond",serif;color:#74675d}
+.scribble-heart{position:absolute;right:-25px;top:-30px;color:#a96f5d;font:64px "Cormorant Garamond",serif;transform:rotate(12deg)}
+.intro-number{position:absolute;bottom:22px;left:9%;font-size:8px;letter-spacing:.2em;color:#887a6d}.intro-number span{padding:0 8px;color:#b47a68}
+.quick-edits{padding:95px 0 105px;display:grid;grid-template-columns:.8fr 1fr 1fr;gap:22px;align-items:center}
+.quick-intro h2{font-size:43px;line-height:.98;margin:13px 0}.quick-intro p{font-size:12px;max-width:230px}
+.edit-tile{height:340px;position:relative;overflow:hidden;display:block;background:#e7dfd4}.edit-tile img{width:100%;height:100%;object-fit:cover;filter:saturate(.72);transition:transform .6s}.edit-tile:hover img{transform:scale(1.035)}
+.edit-tile:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(32,25,20,.58))}
+.tile-index,.tile-title{position:absolute;z-index:1;color:#fff}.tile-index{top:17px;left:18px;font-size:8px;letter-spacing:.18em}.tile-title{bottom:19px;left:20px;font:32px "Cormorant Garamond",serif}.tile-title b{font:16px "DM Sans";margin-left:15px}
+.personal-section{background:#e9e1d6;padding:86px 0 94px}
+.personal-heading{display:grid;grid-template-columns:1.2fr .8fr;gap:8%;align-items:end;margin-bottom:36px}.personal-heading h2{font-size:clamp(39px,4.5vw,57px);line-height:.95;margin:12px 0 0}.personal-heading>p{max-width:340px;font-size:12px;margin:0 0 4px}
+.friend-grid{gap:24px}.friend-card{background:transparent}.friend-image{height:340px;position:relative}.friend-image img{filter:saturate(.76);transition:transform .6s}.friend-index{position:absolute;top:12px;left:13px;background:#fbf9f5;color:#55463b;padding:7px 10px;font-size:9px;letter-spacing:.1em}
+.friend-info{padding:17px 2px 15px}.friend-info .eyebrow{font-size:8px}.friend-info h3{font-size:29px;margin:7px 0 2px}.friend-info p{font-size:11px;max-width:280px;margin:4px 0 12px}.text-link{font-size:9px;letter-spacing:.13em;text-transform:uppercase;border-bottom:1px solid #9a7968;padding-bottom:5px}
+.favourites-section{padding:95px 0}.favourites-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}.favourites-heading h2{font-size:48px;margin:10px 0 0}.favourites-heading .underlined-link{margin-bottom:8px}
+.product-grid{gap:26px 20px}.product-image{height:260px;background:#eee7dc}.product-image img{filter:saturate(.8);transition:transform .5s}.product-meta{padding:12px 0}.product-meta .category-label{font-size:8px;letter-spacing:.14em;color:#8a806e}.product-meta h3{font-size:22px}.price{font-size:12px;color:#493b33}.wish-button{border-radius:0;background:#fbf9f5;width:32px;height:32px}
+.product-actions button{font-size:8px;padding:10px 5px}
+.note-to-you{display:grid;grid-template-columns:1fr 1fr;background:#e9e1d6;min-height:500px}.note-photo{min-height:500px}.note-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.72)}.note-copy{padding:65px clamp(35px,8vw,110px);align-self:center}.note-copy h2{font-size:clamp(48px,5vw,66px);line-height:.9;margin:18px 0}.note-copy p{font-size:12px;max-width:400px}.note-signoff{display:block;font:italic 19px "Cormorant Garamond",serif;margin-top:35px;color:#8f6557}.note-signoff b{font-size:22px;font-weight:400}
+.site-footer{background:#45372f;color:#f6eee5;padding:50px 6% 18px}.footer-top h4{color:#d8b9a8;font-size:9px;letter-spacing:.18em}.footer-top p,.footer-top a{color:#e4d9ce;font-size:11px}.footer-brand .brand-main{color:#fff8ef}.footer-brand .brand-sub{color:#d7a18d}.footer-bottom{border-color:rgba(255,255,255,.18);color:#d8c9bc;font-size:9px;letter-spacing:.08em}
+.page-intro{background:#eee7dc;padding:55px 6%;margin-bottom:35px}.page-intro h1{font-size:64px}.category-card{border-radius:0}.category-overlay h3{font-size:36px}
+.friend-card:hover img,.product-card:hover img{transform:scale(1.035)}
+@media(max-width:850px){.main-nav{gap:13px}.main-nav a{font-size:10px}.home-intro{padding:55px 7%;gap:4%}.intro-copy h1{font-size:66px}.intro-picture{height:350px}.quick-edits{grid-template-columns:1fr 1fr}.quick-intro{grid-column:1/-1}.quick-intro h2 br{display:none}.friend-image{height:260px}.product-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.site-header{height:68px;padding:9px 5%}.brand-main{font-size:25px}.main-nav{top:68px}.header-actions{gap:5px}.home-intro{grid-template-columns:1fr;padding:55px 7% 60px;gap:28px}.intro-copy h1{font-size:65px}.intro-footnote{margin-top:30px}.intro-picture-wrap{width:88%;margin:0 auto 20px}.intro-picture{height:310px}.intro-number{left:7%;bottom:17px}.quick-edits{padding:65px 0;gap:12px}.quick-intro{margin-bottom:10px}.quick-intro h2{font-size:37px}.edit-tile{height:250px}.tile-title{font-size:25px;left:12px}.tile-index{left:12px}.personal-section{padding:65px 0}.personal-heading{grid-template-columns:1fr;gap:10px}.personal-heading h2{font-size:43px}.friend-grid{grid-template-columns:1fr;gap:28px}.friend-image{height:340px}.friend-info{padding-top:14px}.favourites-section{padding:65px 0}.favourites-heading{display:block}.favourites-heading h2{font-size:40px}.favourites-heading .underlined-link{margin-top:4px}.note-to-you{grid-template-columns:1fr}.note-photo{min-height:300px;height:300px}.note-copy{padding:50px 8%}.note-copy h2{font-size:54px}.footer-top{grid-template-columns:1fr 1fr}.page-intro h1{font-size:48px}}
